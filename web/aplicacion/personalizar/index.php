@@ -35,6 +35,8 @@ $colorFondo = COLORESFONDO[$_COOKIE["colorFondo"] ?? "blanco"] ?? "white";
 // Si el valor de la cookie no está en COLORESTEXTO será black
 $colorTexto = COLORESTEXTO[$_COOKIE["colorTexto"] ?? "negro"] ?? "black";
 
+// ==========================================================
+
 // Leo la cookie del contador (si no existe uso 0) y la convierto a número entero
 $contador = (int) ($_COOKIE["contadorVisitas"] ?? 0);
 // Le sumo uno al contador

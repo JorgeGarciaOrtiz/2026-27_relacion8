@@ -12,7 +12,7 @@ class ACLArray extends ACLBase
      *            "permisos" => [1=>false, 2=> XX, .........10=> XXX]
      *          ]
      */
-    private $_roles = [];
+    private array $_roles = [];
 
     /**
      * $_usuarios contiene los usuarios definidos en la ACL
@@ -27,7 +27,7 @@ class ACLArray extends ACLBase
      *          "borrado" =>        
      * ]
      */
-    private $_usuarios = [];
+    private array $_usuarios = [];
 
     function __construct()
     {

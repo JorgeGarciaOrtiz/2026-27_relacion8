@@ -24,7 +24,7 @@ spl_autoload_register(function ($clase) {
     }
 });
 
-// Incluimos la plantilla y las librerías generales de la aplicación
+// Incluyo la plantilla y la librería de validación de la aplicación
 include_once(RUTABASE . "/aplicacion/plantilla/plantilla.php");
 include_once(RUTABASE . "/scripts/librerias/validacion.php");
 

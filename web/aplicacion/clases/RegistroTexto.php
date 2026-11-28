@@ -69,7 +69,7 @@ class RegistroTexto
      * @return void No devuelve nada
      * @throws Exception Si se intenta crear o modificar la propiedad
      */
-    public function __set(string $nombre, mixed $valor)
+    public function __set(string $nombre, mixed $valor): void
     {
         throw new Exception("No existe la propiedad " . $nombre);
     }
@@ -81,7 +81,7 @@ class RegistroTexto
      * @return mixed No llega a devolver nada, siempre lanza una excepción
      * @throws Exception Si se intenta leer la propiedad
      */
-    public function __get(string $nombre)
+    public function __get(string $nombre): mixed
     {
         throw new Exception("No existe la propiedad " . $nombre);
     }
@@ -104,7 +104,7 @@ class RegistroTexto
      * @return void No devuelve nada
      * @throws Exception Si se intenta borrar la propiedad
      */
-    public function __unset(string $nombre)
+    public function __unset(string $nombre): void
     {
         throw new Exception("No existe la propiedad " . $nombre);
     }
